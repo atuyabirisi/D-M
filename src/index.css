@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --forest: #173f35;
+  --deep-green: #102c25;
+  --ivory: #f7f5ef;
+  --gold: #c6a15b;
+  --charcoal: #252a27;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--charcoal);
+  font-family: "Comfortaa", sans-serif;
+}
+
+button,
+a {
+  font-family: inherit;
+}
