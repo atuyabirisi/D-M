@@ -1,5 +1,5 @@
 import { ArrowRight, Compass } from "lucide-react";
-import { Link } from "react-router-dom";
+import safariImage from "../assets/safari.jpeg";
 
 const Hero = () => {
   return (
@@ -7,7 +7,7 @@ const Hero = () => {
       id="home"
       className="relative flex min-h-[750px] items-center overflow-hidden bg-cover bg-center md:min-h-[850px]"
       style={{
-        backgroundImage: "url('src/assets/safari.jpeg')",
+        backgroundImage: `url(${safariImage})`,
       }}
     >
       {/* Dark Overlay */}
