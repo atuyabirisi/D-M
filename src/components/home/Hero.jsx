@@ -1,5 +1,5 @@
 import { ArrowRight, Compass } from "lucide-react";
-import safariImage from "../assets/safari.jpeg";
+import safariImage from "../../assets/safari.jpeg";
 
 const Hero = () => {
   return (
